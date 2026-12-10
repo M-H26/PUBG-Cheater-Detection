@@ -98,8 +98,6 @@ Team members and individual responsibilities will be added after they are finali
 
 Computer Science – Data Science
 
-Orange Digital Hub – Data Analysis & AI Training
-
 GitHub: [M-H26](https://github.com/M-H26)
 
 LinkedIn: [Mohamed Hany](https://www.linkedin.com/in/mohamed-hamouda06/)
